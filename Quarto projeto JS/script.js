@@ -18,7 +18,15 @@ let students = 30;
 //students--;
 
 
-console.log(students);
+//console.log(students);
 
 /* "**" significa expoente */
 /* essa variável de "extraStudents" foi criada por convenção */
+
+
+let result = 1 + 2 * 3 + 4 ** 2;
+
+console.log(result);
+
+/* esses operadores seguem a mesma lógica da matemática (em ordem de prioridade:
+parênteses, expoente, multiplicação, divisão, adição e subtração) */
